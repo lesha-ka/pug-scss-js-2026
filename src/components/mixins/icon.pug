@@ -1,0 +1,4 @@
+//- Миксин для иконок из SVG спрайта
+mixin icon(name, className = '')
+    svg.icon(class=className)
+        use(href=`/assets/img/sprite.svg#${name}`)

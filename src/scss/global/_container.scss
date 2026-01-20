@@ -1,0 +1,23 @@
+@use '../base/mixins' as *;
+
+:root {
+    --sb: calc(100vw - 100%);
+    --vw: calc(100vw - var(--sb));
+    --container-max-width: 1200px;
+    --container-min-field: 1rem;
+    --container-field: calc((var(--vw) - var(--container-max-width)) / 2);
+
+    @include tablet {
+        --container-min-field: 1.5rem;
+    }
+
+    @include desktop {
+        --container-max-width: 1200px;
+    }
+}
+
+.container {
+    width: 100%;
+    padding-inline: max(var(--container-field), var(--container-min-field));
+    margin: 0 auto;
+}

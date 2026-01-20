@@ -1,0 +1,6 @@
+@use 'scss/base/mixins' as *;
+
+.header {
+    position: relative;
+    z-index: var(--index-2);
+}

@@ -1,0 +1,13 @@
+# Gulp файлы (используют CommonJS - это стандарт для Gulp)
+gulp/**/*.js
+gulpfile.js
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+

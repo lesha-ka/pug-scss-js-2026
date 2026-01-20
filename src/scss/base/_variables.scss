@@ -1,0 +1,27 @@
+@use './mixins.scss' as *;
+
+:root {
+    // z-index
+    --index-1: 1000;
+    --index-2: 1020;
+    --index-3: 1030;
+    --index-backdrop: 1040;
+    --index-sidebar: 1050;
+    --index-header: 1060;
+    --index-modal: 1070;
+    --index-top: 1080;
+
+    // Breakpoints
+    --tablet: 768px;
+    --tablet-big: 1024px;
+    --desktop: 1248px;
+
+    // Fonts
+    --font-primary: 'Inter', -apple-system, helvetica, arial, sans-serif;
+
+    // Colors
+    --text-primary: #333;
+    --text-secondary: #666;
+    --bg-primary: #fff;
+    --bg-secondary: #f9f9f9;
+}

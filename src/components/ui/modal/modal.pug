@@ -1,0 +1,35 @@
+//- Миксин для модального окна
+//-
+//- Совместим с modal.js скриптом
+//- Использует классы: js-modal, js-modalOpen, js-modalClose
+//- Состояния: hide (скрыта), block (открыта), decrease (закрывается)
+//-
+//- Перед использованием необходимо включить миксины:
+//-   include modal-header
+//-   include modal-content
+//-   include modal-footer
+//-
+//- Пример использования:
+//-   // Кнопка для открытия
+//-   button.js-modalOpen(data-modal='my-modal', type='button') Открыть модалку
+//-
+//-   // Модальное окно
+//-   +modal('my-modal')
+//-       +modal-header('Заголовок модалки')
+//-       +modal-content
+//-           p Контент модалки
+//-       +modal-footer('Сохранить', 'Отмена')
+//-
+//- Особенности:
+//- - Модалка автоматически закрывается по ESC (через modal.js)
+//- - Модалка закрывается при клике на фон (через modal.js)
+//- - Кнопка закрытия в шапке автоматически имеет класс js-modalClose
+//- - Кнопка отмены в футере автоматически имеет класс js-modalClose
+//-
+//- @param {string} id - Уникальный ID модалки (обязательно, используется в data-modal)
+//- @param {string} className - Дополнительные CSS классы (опционально)
+mixin modal(id, className = '')
+    - const classes = ['modal', 'js-modal', 'hide', className].filter(Boolean).join(' ')
+    div(id=id, class=classes)
+        .modal__inner
+            block

@@ -1,0 +1,4 @@
+# Ignore Pug files - Prettier doesn't support them
+*.pug
+**/*.pug
+

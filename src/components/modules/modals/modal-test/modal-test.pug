@@ -1,0 +1,13 @@
+//- Пример модального окна
+//- Подключайте на страницах, где нужна модалка с QR-кодом:
+//- include ../../../modules/modals/modal-test/modal-test
+
+include ../../../ui/modal/modal
+include ../../../ui/modal/modal-header
+include ../../../ui/modal/modal-content
+
++modal('modal-test')
+    +modal-header('Тестовый заголок')
+    +modal-content
+        .modal-test
+            span Тестовый контент

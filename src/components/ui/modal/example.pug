@@ -1,0 +1,29 @@
+//- Пример использования модального окна
+//-
+//- Этот файл демонстрирует, как использовать модалку с modal.js скриптом
+
+// Подключаем необходимые миксины
+include modal
+include modal-header
+include modal-content
+
+// Кнопка для открытия модалки
+button.js-modalOpen(data-modal='example-modal', type='button') Открыть модалку
+
+// Модальное окно
++modal('example-modal')
+    +modal-header('Пример модального окна')
+    +modal-content
+        p Это пример контента модального окна.
+        p Вы можете разместить здесь любой контент: формы, текст, изображения и т.д.
+
+// Пример модалки без заголовка
+button.js-modalOpen(data-modal='example-modal-2', type='button') Открыть модалку без заголовка
+
++modal('example-modal-2')
+    +modal-header()
+        // Кастомный контент в шапке
+        .custom-header-content
+            span Кастомная шапка
+    +modal-content
+        p Модалка с кастомной шапкой

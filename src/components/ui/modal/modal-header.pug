@@ -1,0 +1,18 @@
+//- Миксин для шапки модального окна
+//-
+//- Пример использования:
+//-   +modal-header('Заголовок')
+//-   +modal-header() Контент без заголовка
+//-
+//- @param {string} title - Заголовок модалки (опционально)
+//- @param {string} className - Дополнительные CSS классы (опционально)
+include ../../mixins/icon
+
+mixin modal-header(title = '', className = '')
+    - const classes = ['modal__head', className].filter(Boolean).join(' ')
+    div(class=classes)
+        if title
+            h2.modal__title= title
+        if block
+            block
+        button.modal__close.js-modalClose(type='button', aria-label='Закрыть')

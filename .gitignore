@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Кэш
+.cache/
+.eslintcache
+.stylelintcache
+
+# Временные файлы
+*.tmp
+*.temp
+
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build
+dist/

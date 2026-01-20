@@ -1,0 +1,6 @@
+@use 'scss/base/mixins' as *;
+
+.footer {
+    position: relative;
+    z-index: var(--index-1);
+}

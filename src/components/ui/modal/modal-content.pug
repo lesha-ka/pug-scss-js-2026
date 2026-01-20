@@ -1,0 +1,12 @@
+//- Миксин для контентной области модального окна
+//-
+//- Пример использования:
+//-   +modal-content
+//-       p Текст контента
+//-       form Форма
+//-
+//- @param {string} className - Дополнительные CSS классы (опционально)
+mixin modal-content(className = '')
+    - const classes = ['modal__content', className].filter(Boolean).join(' ')
+    div(class=classes)
+        block
